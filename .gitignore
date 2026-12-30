@@ -1,0 +1,32 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Build outputs
+target/
+build/
+out/
+node_modules/
+
+# Secrets / local environment
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+credentials.*
+config.local.properties
+
+# Logs & temporary reports
+*.log
+allure-results/
+newman-report*.json
+screenshots/local-*
