@@ -1,0 +1,10 @@
+Req ID,Requirement Summary,Test Case IDs,Executed,Passed,Failed,Not Executed,Linked Bug IDs
+REQ-01,Authentication & protected route access,TC-SD-001;TC-SD-002;TC-SD-003;TC-SD-004;TC-SD-005;TC-SD-006;TC-SD-007;TC-SD-008,8,8,0,0,
+REQ-02,Product catalog display & sorting,TC-SD-009;TC-SD-010;TC-SD-011;TC-SD-012;TC-SD-013,5,5,0,0,
+REQ-03,Product detail page & back navigation,TC-SD-014;TC-SD-015,2,2,0,0,
+REQ-04,Shopping cart add remove & badge updates,TC-SD-016;TC-SD-017;TC-SD-018,2,2,0,1,
+REQ-05,Checkout validation calculation & completion,TC-SD-019;TC-SD-020;TC-SD-021;TC-SD-022;TC-SD-023;TC-SD-024;TC-SD-025,6,6,0,1,
+REQ-06,Sidebar navigation & Reset App State,TC-SD-026;TC-SD-027,2,1,1,0,BUG-SD-001
+REQ-07,Exploratory defect checks (problem_user),TC-SD-028;TC-SD-029;TC-SD-030;TC-SD-031;TC-SD-032;TC-SD-033,6,0,6,0,BUG-SD-002;BUG-SD-003;BUG-SD-004;BUG-SD-005;BUG-SD-006;BUG-SD-007
+REQ-08,Extended user/browser/mobile coverage,TC-SD-034;TC-SD-035;TC-SD-036;TC-SD-037,0,0,0,4,
+TOTAL,All requirements,37 total cases,31,24,7,6,7 bugs

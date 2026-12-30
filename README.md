@@ -8,7 +8,7 @@ A fresher-friendly Quality Assurance portfolio covering manual testing, API test
 
 | # | Project | Tech / Focus | Status |
 |---|---|---|---|
-| 1 | [Manual Testing — SauceDemo](./01-manual-testing-saucedemo/README.md) | Test Plan, Test Cases, RTM, Bug Reports | In progress |
+| 1 | [Manual Testing — SauceDemo](./01-manual-testing-saucedemo/README.md) | Test Plan, Test Cases, RTM, Bug Reports | Completed (31/37 executed, 7 bugs) |
 | 2 | API Testing — Restful-Booker | Postman, Newman, REST Assured | Planned |
 | 3 | UI Automation — SauceDemo | Selenium WebDriver, Java, TestNG, POM | Planned |
 | 4 | CI/CD Pipeline & Allure Reports | GitHub Actions, Allure | Planned |
